@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1 align="center">Works log</h1>
+    {% for work in work_list %}
+        <h1>Activity #{{ loop.index }}</h1>
+        <table style="border-collapse: collapse; border: 2px solid rgb(140 140 140); font-family: sans-serif; font-size: 0.8rem; letter-spacing: 1px;">
+            <tr>
+                <td align="left">Title of activity</td>
+                <td align="left">Team leader</td>
+                <td align="left">Duration</td>
+                <td align="left">List of collaborators</td>
+                <td align="left">Is finished</td>
+            </tr>
+            <tr>
+                {% for rw in work %}
+                    <td align="center">⠀⠀{{ rw }}   ⠀</td>
+                {% endfor %}
+            </tr>
+        <table>
+    {% endfor %}
+{% endblock %}
