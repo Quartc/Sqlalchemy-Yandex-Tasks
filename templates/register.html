@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %} {{ title }}{% endblock %}
+
+{% block content %}
+    <h3><font color=blue>Message: {{ msg }}</font></h3>
+    <h3>Register Form</h3>
+    <form method="post">
+        <h>Login / email</h>
+        <input type="text" class="form-control" id="login" name="login">
+        <br><h>⠀</h></br>
+        <h>Password</h>
+        <input type="text" class="form-control" id="password" name="password">
+        <br><h>⠀</h></br>
+        <h>Repeat password</h>
+        <input type="text" class="form-control" id="password2" name="password2">
+        <br><h>⠀</h></br>
+        <h>Surname</h>
+        <input type="text" class="form-control" id="surname" name="surname">
+        <br><h>⠀</h></br>
+        <h>Name</h>
+        <input type="text" class="form-control" id="name" name="name">
+        <br><h>⠀</h></br>
+        <h>Age</h>
+        <input type="text" class="form-control" id="age" name="age">
+        <br><h>⠀</h></br>
+        <h>Position</h>
+        <input type="text" class="form-control" id="position" name="position">
+        <br><h>⠀</h></br>
+        <h>Speciality</h>
+        <input type="text" class="form-control" id="speciality" name="speciality">
+        <br><h>⠀</h></br>
+        <h>Address</h>
+        <input type="text" class="form-control" id="address" name="address">
+        <br><h>⠀</h></br>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+{% endblock %}
